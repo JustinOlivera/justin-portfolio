@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Justin Olivera — Portfolio</title>
+  <meta name="description" content="Portfolio of Justin Olivera — Computer Science student & software engineer." />
+  <link rel="icon" href="assets/favicon.ico">
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#hero">JUSTIN O.</a>
+      <nav class="nav" id="nav">
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <button id="toggle-theme" class="btn-icon" aria-label="Toggle theme">🌗</button>
+      </nav>
+      <button id="mobile-nav-toggle" aria-label="Open menu" class="hamburger">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="hero" class="hero container">
+      <div class="hero-left">
+        <h1 class="hero-title">Hi — I'm <span class="accent">Justin Olivera</span></h1>
+        <p class="hero-sub">Computer Science student (Western Michigan University) — I build reliable systems, full-stack web apps, and developer tooling. Passionate about debugging, scalable APIs, and thoughtful UX.</p>
+
+        <div class="hero-cta">
+          <a href="#projects" class="btn primary">See projects</a>
+          <a id="download-resume" href="#about" class="btn outline">View resume</a>
+        </div>
+
+        <div class="hero-tags">
+          <span class="tag">Python</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">Docker</span>
+          <span class="tag">C</span>
+        </div>
+      </div>
+
+      <aside class="hero-right">
+        <div class="profile-card glass">
+          <div class="profile-image-wrap">
+            <img src="assets/justin-photo.jpg" alt="Photo of Justin Olivera" id="profile-photo" />
+          </div>
+          <div class="profile-meta">
+            <h3>Justin Olivera</h3>
+            <p class="muted">Computer Science • WMU • GPA 3.61</p>
+            <div class="profile-stats">
+              <div><strong>3</strong><span>Roles</span></div>
+              <div><strong>1+</strong><span>Production Projects</span></div>
+              <div><strong>NSBE</strong><span>Member</span></div>
+            </div>
+            <div class="profile-contact">
+              <a class="link" href="mailto:jwh1014@wmich.edu">jwh1014@wmich.edu</a>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="container section">
+      <h2 class="section-title">Selected Projects</h2>
+      <p class="section-sub">Work highlights — engineering, full-stack, and UX-focused projects.</p>
+
+      <div class="projects-grid" id="projects-grid">
+        <article class="project-card glass">
+          <div class="project-top">
+            <h3>E-Commerce Clothing Website</h3>
+            <p class="muted">Full-stack, responsive shopping site</p>
+          </div>
+          <p>Built a fully functional e-commerce site — responsive UI, shopping cart, and secure user interactions. End-to-end problem solving from design to deployment.</p>
+          <div class="project-actions">
+            <a href="https://github.com/JustinOlivera" class="link" target="_blank">Code</a>
+            <a href="#" class="link">Live</a>
+          </div>
+        </article>
+
+        <article class="project-card glass">
+          <div class="project-top">
+            <h3>Recommender System</h3>
+            <p class="muted">Dockerized ML pipeline & API</p>
+          </div>
+          <p>Developed a recommender using collaborative filtering, containerized with Docker, and exposed via a lightweight API for demos.</p>
+          <div class="project-actions">
+            <a href="https://github.com/JustinOlivera" class="link" target="_blank">GitHub</a>
+          </div>
+        </article>
+
+        <article class="project-card glass">
+          <div class="project-top">
+            <h3>Lab Tools & Automation</h3>
+            <p class="muted">Scripts & troubleshooting</p>
+          </div>
+          <p>Created scripts and tools to streamline lab operations while aiding faculty — improving debugging and process reliability in engineering labs.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="container section">
+      <h2 class="section-title">Experience</h2>
+
+      <div class="timeline">
+        <div class="timeline-item glass">
+          <h3>Computer Engineer Aid — Western Michigan University (College of Engineering & Applied Sciences)</h3>
+          <p class="muted">May 2025 — Present</p>
+          <ul>
+            <li>Developed scripts and tools to streamline engineering lab operations.</li>
+            <li>Assisted in troubleshooting and debugging software applications used by faculty and students.</li>
+            <li>Gained exposure to system-level programming and hardware/software integration.</li>
+          </ul>
+        </div>
+
+        <div class="timeline-item glass">
+          <h3>Electrical Engineer Aid — Western Michigan University (College of Engineering & Applied Sciences)</h3>
+          <p class="muted">July 2025 — Present</p>
+          <ul>
+            <li>Supported microcontroller projects and software-driven electrical systems.</li>
+            <li>Documented processes and validated component reliability through testing.</li>
+          </ul>
+        </div>
+
+        <div class="timeline-item glass">
+          <h3>Facility Technician — WMU Student Center</h3>
+          <p class="muted">Aug 2023 — Aug 2025</p>
+          <ul>
+            <li>Maintained a safe, functional environment for students and visitors.</li>
+            <li>Collaborated on IT improvements and offered IT assistance for facility systems.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="container section">
+      <h2 class="section-title">Skills</h2>
+      <div class="skills-grid">
+        <div class="skill glass">
+          <h4>Languages & Tools</h4>
+          <p>Python • C • HTML • CSS • JavaScript • R • Docker</p>
+        </div>
+        <div class="skill glass">
+          <h4>Areas</h4>
+          <p>Software Engineering • Cybersecurity basics • Data Analysis • Systems</p>
+        </div>
+        <div class="skill glass">
+          <h4>Strengths</h4>
+          <p>Debugging • Full-Stack Development • Team Collaboration • Problem Solving</p>
+        </div>
+        <div class="skill glass">
+          <h4>Awards & Orgs</h4>
+          <p>Western Michigan Achievement Award • Dean's List • NSBE • CAMP • Developer's Club</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT / RESUME -->
+    <section id="about" class="container section about-section">
+      <div class="about-left glass">
+        <h2 class="section-title">About me</h2>
+        <p>Computer Science student at Western Michigan University (GPA 3.61). I enjoy turning ambiguous problems into working systems — from lab automation scripts to full-stack web apps. I'm focused on reliability, readable code, and collaborating on solutions that scale.</p>
+
+        <ul class="about-list">
+          <li><strong>Education</strong>: Western Michigan University — Bachelor's in Computer Science (2023 — 2027 expected)</li>
+          <li><strong>Location</strong>: Posen, IL</li>
+          <li><strong>Open to</strong>: Internships & part-time engineering roles</li>
+        </ul>
+
+        <a href="#about" class="btn outline" target="_blank">View resume details</a>
+      </div>
+
+      <div class="about-right">
+        <div class="resume-embed glass">
+          <h3>Resume (summary)</h3>
+          <div class="resume-summary">
+            <h4>Experience</h4>
+            <p><strong>Computer Engineer Aid</strong> — Developed scripts, troubleshooting tools, and supported lab systems (May 2025 - Present).</p>
+            <p><strong>Electrical Engineer Aid</strong> — Supported microcontroller projects and documented testing processes (July 2025 - Present).</p>
+            <p><strong>Facility Technician</strong> — WMU Student Center (Aug 2023 - Aug 2025) — maintenance, IT improvements, cross-team collaboration.</p>
+
+            <h4>Skills</h4>
+            <p>Python, C, HTML, CSS, JavaScript, R, Docker. Areas: Cybersecurity, Data Analysis, Software Engineering, Windows Systems.</p>
+
+            <h4>Awards & Organizations</h4>
+            <p>Western Michigan Achievement Award; Dean's List; NSBE; CAMP; Developer's Club.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="container section contact-section">
+      <h2 class="section-title">Contact</h2>
+      <p class="section-sub">Interested in collaborating? Send a message or email me.</p>
+
+      <div class="contact-grid">
+        <form id="contact-form" class="contact-form glass" action="#" onsubmit="handleContactSubmit(event)">
+          <label for="name">Name</label>
+          <input id="name" name="name" required />
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required />
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" required></textarea>
+
+          <div class="form-actions">
+            <button type="submit" class="btn primary">Send</button>
+            <button type="button" class="btn outline" onclick="location.href='mailto:jwh1014@wmich.edu'">Email me</button>
+          </div>
+          <p class="muted small">This uses mailto (no backend). To activate a real form, I'll add Formspree/Netlify instructions if you want.</p>
+        </form>
+
+        <div class="contact-info glass">
+          <h3>Get in touch</h3>
+          <p>Email: <a href="mailto:jwh1014@wmich.edu">jwh1014@wmich.edu</a></p>
+          <p>Location: Posen, IL</p>
+          <div class="social">
+            <a href="https://github.com/JustinOlivera" class="link" target="_blank">GitHub</a>
+            <a href="https://www.linkedin.com/in/justin-olivera-4b125533a/" class="link" target="_blank">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Justin Olivera — Built with care.</p>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
